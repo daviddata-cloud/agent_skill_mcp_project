@@ -64,7 +64,8 @@ python doc_mcp/build_doc_index.py --docs_dir ./doc_mcp/docs --out_map ./doc_mcp/
 
 ## run samples
 
-```C:\Users\davidzhang\Downloads\ml\ml\enterprise_agent_poc_project>python enterprise_demo.py --person "Ava Nguyen" --destination Chicago --date 2026-03-12 --auto-approve
+```
+C:\Users\davidzhang\Downloads\ml\ml\enterprise_agent_poc_project>python enterprise_demo.py --person "Ava Nguyen" --destination Chicago --date 2026-03-12 --auto-approve
 [db_mcp] [db_mcp_server] Ready. Loaded C:\Users\davidzhang\Downloads\ml\ml\enterprise_agent_poc_project\db_mcp\data\hr_people.csv. Tools: 4
 [doc_mcp] [doc_mcp_server] Loaded 4 docs. FTS5=yes
 [doc_mcp] [doc_mcp_server] Ready.
