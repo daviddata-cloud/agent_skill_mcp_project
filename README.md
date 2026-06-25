@@ -2,7 +2,7 @@
 
 This repository is a **fully open-source**, **runnable** example of an "agent skill" that composes **two local MCP servers**
 over **stdio** (newline-delimited JSON-RPC 2.0):
-
+Note: dummy/public/synthetic data only in this project.
 1. **DB MCP**: loads an HR `people.csv` (with **3 metadata lines**) into **SQLite** and exposes read-only tools.
 2. **Doc MCP**: exposes local docs as MCP resources and provides full-text search (SQLite FTS5 when available).
 
